@@ -38,15 +38,6 @@ Cloudflare que publica tudo no Discord. Código privado.
 chaveamento, estatísticas e bolão, tudo em tempo real no navegador.
 [Abrir o site](https://copa-lol.pages.dev/)
 
-<br>
-
-<a href="https://dev-deeh.github.io/cafe-da-manha-suporte/"><img src="assets/cafe.png" alt="Café da Manhã do Suporte" width="100%"></a>
-
-**Café da Manhã do Suporte**: sistema interno que organiza o café da manhã mensal de uma equipe, do sorteio
-dos grupos ao rateio das despesas, sincronizado entre todos.
-[Abrir o site](https://dev-deeh.github.io/cafe-da-manha-suporte/) ·
-[Ver o código](https://github.com/Dev-Deeh/cafe-da-manha-suporte)
-
 ## Tecnologias
 
 | Área | Ferramentas |
