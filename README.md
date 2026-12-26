@@ -1,53 +1,34 @@
-<div align="center">
+<img src="assets/banner.png" alt="Deeh: sites, bots e aplicativos para quem joga League of Legends" width="100%">
 
-<img src="assets/banner.png" alt="Dev-Deeh, desenvolvedor de software" width="100%">
+Cuido de cada projeto do começo ao fim: converso com quem vai usar, desenho a tela, escrevo o código e acompanho depois que está no ar.
 
-</div>
+## deehdrafter
 
-## Sobre
+<a href="https://deehdrafter.lol"><img src="assets/deehdrafter.webp" alt="Sala de draft com dois times, dez bans e o tempo da escolha" width="100%"></a>
 
-Desenvolvedor de software focado em produtos que as pessoas usam todos os dias: bots para Discord,
-aplicativos web instaláveis no celular e automações que rodam sozinhas na nuvem.
+Site grátis de picks e bans. Um link só serve para os dois capitães e para quem assiste. Tem Fearless, Ironman e um mapa 3D do Rift para montar a jogada depois do draft.
 
-Cuido do projeto de ponta a ponta: entendo o problema com quem vai usar, desenho a interface, escrevo o
-código, coloco no ar e acompanho em produção. Gosto de soluções simples, rápidas e com custo de hospedagem
-zero, usando Python, JavaScript, Firebase, Cloudflare e Google Cloud.
+**[deehdrafter.lol](https://deehdrafter.lol)**
 
-## Projetos
+## Bot Deeh LOL
 
-<a href="https://github.com/Dev-Deeh/bot-lol-discord"><img src="assets/bot.png" alt="Bot Deeh LOL" width="100%"></a>
+<a href="https://bot.deehdrafter.lol"><img src="assets/bot.webp" alt="Site do bot, com o card dos times azul e vermelho" width="100%"></a>
 
-**Bot Deeh LOL**: bot de Discord para times de League of Legends, no ar 24 horas e usado por dois times.
-Analisa adversários pela API da Riot e sugere bans, reconhece tier lists por imagem, organiza o servidor e
-transforma os avisos do aplicativo do time em cards.
-[Ver o código](https://github.com/Dev-Deeh/bot-lol-discord)
+Inhouse 5x5 inteiro dentro do Discord: junta dez pessoas, equilibra os times, abre as calls, cria a sala no LoL e guarda o resultado. Também mostra perfil, partida ao vivo e scout do time adversário.
 
-<br>
+**[bot.deehdrafter.lol](https://bot.deehdrafter.lol)** · [código](https://github.com/Dev-Deeh/bot-lol-discord)
 
-<img src="assets/bloom.png" alt="App do time Bloom" width="100%">
+## Mais projetos
 
-**App do time Bloom**: aplicativo web instalável (PWA) usado pelos times Bloom White e Bloom Red. Agenda,
-confirmação de presença, voto de MVP, scout e draft, com notificações push e um robô serverless no
-Cloudflare que publica tudo no Discord. Código privado.
+<p>
+<a href="https://copa-lol.pages.dev"><img src="assets/copa.png" alt="Copa LoL: campeonatos entre amigos, da inscrição à final" width="49%"></a>
+<img src="assets/bloom.png" alt="Bloom: o aplicativo de um time, com agenda, treinos e avisos no celular" width="49%">
+</p>
 
-<br>
+[Copa LoL](https://copa-lol.pages.dev) é aberta para qualquer pessoa ver. O aplicativo do Bloom é fechado, só para o time.
 
-<a href="https://copa-lol.pages.dev/"><img src="assets/copa.png" alt="Copa LoL" width="100%"></a>
+## O que eu uso
 
-**Copa LoL**: plataforma para campeonatos amistosos com inscrições, escolha de capitães, draft ao vivo,
-chaveamento, estatísticas e bolão, tudo em tempo real no navegador.
-[Abrir o site](https://copa-lol.pages.dev/)
+Python, JavaScript, HTML e CSS. No servidor, Cloudflare Workers, Firebase, Google Cloud e SQLite. Nos bots, discord.py e a API da Riot.
 
-## Tecnologias
-
-| Área | Ferramentas |
-|---|---|
-| Linguagens | Python, JavaScript, HTML, CSS, SQL |
-| Back-end e bots | discord.py, aiohttp, SQLite, APIs REST |
-| Front-end | JavaScript puro, PWA, Service Worker |
-| Dados e nuvem | Firebase (Firestore, Hosting, Cloud Messaging), Cloudflare Workers e Pages, Google Cloud |
-| Imagem | Pillow e NumPy para gerar cards e reconhecer imagens |
-
-<br>
-
-<p align="center"><sub>League of Legends é marca registrada da Riot Games, Inc. Estes projetos não são endossados pela Riot Games.</sub></p>
+<sub>League of Legends é marca registrada da Riot Games, Inc. Estes projetos não são endossados pela Riot Games.</sub>
