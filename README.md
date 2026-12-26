@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Deeh: sites, bots e aplicativos para quem joga League of Legends" width="100%">
+<img src="assets/capa-deeh.png" alt="Deeh: sites, bots e aplicativos para quem joga League of Legends" width="100%">
 
 Cuido de cada projeto do começo ao fim: converso com quem vai usar, desenho a tela, escrevo o código e acompanho depois que está no ar.
 
@@ -21,8 +21,8 @@ Inhouse 5x5 inteiro dentro do Discord: junta dez pessoas, equilibra os times, ab
 ## Mais projetos
 
 <p>
-<a href="https://copa-lol.pages.dev"><img src="assets/copa.png" alt="Copa LoL: campeonatos entre amigos, da inscrição à final" width="49%"></a>
-<img src="assets/bloom.png" alt="Bloom: o aplicativo de um time, com agenda, treinos e avisos no celular" width="49%">
+<a href="https://copa-lol.pages.dev"><img src="assets/copa-lol.png" alt="Copa LoL: campeonatos entre amigos, da inscrição à final" width="49%"></a>
+<img src="assets/bloom-app.png" alt="Bloom: o aplicativo de um time, com agenda, treinos e avisos no celular" width="49%">
 </p>
 
 [Copa LoL](https://copa-lol.pages.dev) é aberta para qualquer pessoa ver. O aplicativo do Bloom é fechado, só para o time.
